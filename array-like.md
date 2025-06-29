@@ -1,3 +1,7 @@
+---
+title: "@nick/is/array-like"
+---
+
 # @nick/is/array-like
 
 ## `isArrayLike`
